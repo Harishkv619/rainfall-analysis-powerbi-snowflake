@@ -24,7 +24,7 @@ The course uses AWS S3 for loading. I set up the bucket, IAM role and storage in
 - Average humidity is nearly flat (about 55 to 56) across year, season, crop and location.
 
 ## Dashboard
-![Rainfall](screenshots/04_rainfall.png)
-![Temperature](screenshots/05_temperature.png)
-![Humidity](screenshots/06_humidity.png)
-![Yield](screenshots/07_yield.png)
+![Rainfall](Screenshots/04_rainfall.png)
+![Temperature](Screenshots/05_temperature.png)
+![Humidity](Screenshots/06_humidity.png)
+![Yield](Screenshots/07_yield.png)
