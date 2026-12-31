@@ -26,5 +26,5 @@ The course uses AWS S3 for loading. I set up the bucket, IAM role and storage in
 ## Dashboard
 ![Rainfall](Screenshots/04_rainfall.png)
 ![Temperature](Screenshots/05_temperature.png)
-![Humidity](Screenshots/06_humidity.png)
+![Humidity](Screenshots/06_Humidity.png)
 ![Yield](Screenshots/07_yield.png)
